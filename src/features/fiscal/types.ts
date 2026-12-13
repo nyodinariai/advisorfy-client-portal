@@ -27,7 +27,7 @@ export interface ObrigacaoAcessoria {
 
 /** Guia publicada pelo escritório (PIS, COFINS, IRPJ, CSLL, ICMS, ISS). `statusEfetivo` é o que vale para o
  *  cliente: guia enviada cuja apuração mudou depois da publicação aparece como substituída. */
-export type TributoGuia = 'PIS' | 'COFINS' | 'IRPJ' | 'CSLL' | 'ICMS' | 'ISS' | 'DAS';
+export type TributoGuia = 'PIS' | 'COFINS' | 'IRPJ' | 'CSLL' | 'ICMS' | 'ISS' | 'DAS' | 'INSS' | 'TERCEIROS' | 'IRRF';
 export type StatusGuiaCliente = 'ENVIADA' | 'PAGA' | 'SUBSTITUIDA';
 export type ConfirmacaoPagamento = 'CLIENTE' | 'ESCRITORIO' | 'RECEITA_FEDERAL';
 

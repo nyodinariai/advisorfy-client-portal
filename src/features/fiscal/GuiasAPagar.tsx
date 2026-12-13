@@ -15,6 +15,7 @@ import type { GuiaCliente, StatusGuiaCliente, TributoGuia } from './types';
 
 const NOME_GUIA: Record<TributoGuia, string> = {
   PIS: 'DARF PIS', COFINS: 'DARF COFINS', IRPJ: 'DARF IRPJ', CSLL: 'DARF CSLL', ICMS: 'Guia estadual (ICMS)', ISS: 'Guia municipal (ISS)', DAS: 'DAS (Simples Nacional)',
+  INSS: 'DARF INSS da folha', TERCEIROS: 'DARF contribuições a terceiros (folha)', IRRF: 'DARF IRRF da folha',
 };
 
 const STATUS_LABEL: Record<StatusGuiaCliente, string> = {
